@@ -1,0 +1,20 @@
+uart_tb.vhd:89:5:@400ns:(report note): === Test 1: Tx -> monitor, Tx -> loopback Rx ===
+uart_tb.vhd:143:9:@82910ns:(report note): TX monitor: byte 85 OK
+uart_tb.vhd:186:9:@82970ns:(report note): LOOPBACK: byte 85 OK
+uart_tb.vhd:143:9:@169790ns:(report note): TX monitor: byte 163 OK
+uart_tb.vhd:186:9:@169850ns:(report note): LOOPBACK: byte 163 OK
+uart_tb.vhd:143:9:@256670ns:(report note): TX monitor: byte 255 OK
+uart_tb.vhd:186:9:@256730ns:(report note): LOOPBACK: byte 255 OK
+uart_tb.vhd:143:9:@343550ns:(report note): TX monitor: byte 0 OK
+uart_tb.vhd:186:9:@343610ns:(report note): LOOPBACK: byte 0 OK
+uart_tb.vhd:143:9:@430430ns:(report note): TX monitor: byte 60 OK
+uart_tb.vhd:186:9:@430490ns:(report note): LOOPBACK: byte 60 OK
+uart_tb.vhd:100:5:@434790ns:(report note): === Test 2: external device -> Rx ===
+uart_tb.vhd:163:9:@517310ns:(report note): RX: byte 85 OK
+uart_tb.vhd:163:9:@612790ns:(report note): RX: byte 163 OK
+uart_tb.vhd:163:9:@708270ns:(report note): RX: byte 255 OK
+uart_tb.vhd:163:9:@803750ns:(report note): RX: byte 0 OK
+uart_tb.vhd:163:9:@899230ns:(report note): RX: byte 60 OK
+uart_tb.vhd:105:5:@912190ns:(report note): === Test 3: framing error ===
+uart_tb.vhd:168:5:@994710ns:(report note): RX: framing error detected (expected)
+uart_tb.vhd:112:7:@1085790ns:(report note): TEST PASSED: all checks OK
